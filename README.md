@@ -16,7 +16,7 @@ Please check the **Issues** tab first to see if the problem has already been rep
 
 1. **Minecraft Version:** (e.g. `1.21.1`, `1.21.11`, `26.3`)
 2. **Platform / Loader:** `Datapack`, `Fabric`, `Forge` or `NeoForge` (plus loader version)
-3. **SH: Buried Halls Version:** (e.g. `1.6.1` – shown in the file name or the mod list)
+3. **SH: Buried Halls Version:** (e.g.  `1.7`shown in the file name or the mod list)
 4. **Environment:** Singleplayer or server (plus server software, e.g. Fabric, NeoForge, Paper)
 5. **Modpack:** Name and version, if you are playing one
 6. **New or existing world:** Structures only generate in newly generated chunks. Did you add or update SH: Buried Halls in an existing world?
